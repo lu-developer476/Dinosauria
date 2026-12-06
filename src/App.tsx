@@ -1052,9 +1052,6 @@ const gallery = useMemo(
           <small>
             © {new Date().getFullYear()} Todos los derechos reservados - Diseño y Programación realizado por <a href="https://www.linkedin.com/in/l-montenegro/" target="_blank" rel="noopener noreferrer">Lucas Montenegro</a> ®
           </small>
-          <small>
-            Built with HTML5, CSS3, JavaScript, TypeScript, CoffeeScript & React.js • UX/UI Interface • Deployed on Vercel ®
-          </small>
         </div>
       </footer>
     </>
