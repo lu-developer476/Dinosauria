@@ -428,9 +428,31 @@ section[id]{scroll-margin-top:90px}
 
 /* FOOTER */
 .footer{
-  padding:36px 0 48px;
+  padding:12px 0;
   border-top:1px solid var(--line);
   color:var(--muted);
+}
+
+.footer-inner{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+.footer-inner small{
+  display:block;
+  line-height:1.4;
+}
+
+.footer-inner a{
+  color:var(--accent);
+}
+
+.footer-inner a:hover,
+.footer-inner a:focus-visible{
+  text-decoration:underline;
+  text-underline-offset:3px;
 }
 
 /* ============================= */
