@@ -104,7 +104,7 @@ const translations = {
     galleryEmpty: "There are no gallery images for this selection.",
     modalAlt: "Expanded view",
     rights: "All rights reserved",
-    footerCredit: "Designed and developed by",
+    footerCredit: "Design and Programming by",
     categoryLabel: "Category",
     dinoLabel: "Entry",
     selectDino: "Choose a dinosaur",
