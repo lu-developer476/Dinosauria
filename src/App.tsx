@@ -49,6 +49,7 @@ const translations = {
     galleryEmpty: "No hay imágenes de galería para esta selección.",
     modalAlt: "Vista ampliada",
     rights: "Todos los derechos reservados",
+    footerCredit: "Diseño y programación por",
     categoryLabel: "Categoría",
     dinoLabel: "Entrada",
     selectDino: "Elegí un dinosaurio",
@@ -103,6 +104,7 @@ const translations = {
     galleryEmpty: "There are no gallery images for this selection.",
     modalAlt: "Expanded view",
     rights: "All rights reserved",
+    footerCredit: "Designed and developed by",
     categoryLabel: "Category",
     dinoLabel: "Entry",
     selectDino: "Choose a dinosaur",
@@ -1050,7 +1052,11 @@ const gallery = useMemo(
       <footer className="footer">
         <div className="container footer-inner">
           <small>
-            © {new Date().getFullYear()} Todos los derechos reservados - Diseño y Programación realizado por <a href="https://www.linkedin.com/in/l-montenegro/" target="_blank" rel="noopener noreferrer">Lucas Montenegro</a> ®
+            © {new Date().getFullYear()} {t.rights} · {t.footerCredit}{" "}
+            <a href="https://www.linkedin.com/in/l-montenegro/" target="_blank" rel="noopener noreferrer">
+              Lucas Montenegro
+            </a>{" "}
+            ®
           </small>
         </div>
       </footer>
