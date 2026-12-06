@@ -1050,7 +1050,7 @@ const gallery = useMemo(
       <footer className="footer">
         <div className="container footer-inner">
           <small>
-            © {new Date().getFullYear()} {t.rights} • Built with HTML5, CSS3, JavaScript, TypeScript, CoffeeScript & React.js • UX/UI Interface • Deployed on Vercel ®
+            © 2026 Todos los derechos reservados - Diseño y Programación realizado por <a href="https://www.linkedin.com/in/l-montenegro/" target="_blank" rel="noopener noreferrer">Lucas Montenegro</a> ®
           </small>
           <small>
             Built with HTML5, CSS3, JavaScript, TypeScript, CoffeeScript & React.js • UX/UI Interface • Deployed on Vercel ®
